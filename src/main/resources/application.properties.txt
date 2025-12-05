@@ -1,0 +1,20 @@
+#It is just a copy file of application.properties.
+#Copy the cofiguration i have given below and paste/add to your src/main/resources/application.properties file.
+
+spring.servlet.multipart.enabled=true
+
+# Threshold after which file written to disk
+spring.servlet.multipart.file-size-threshold=2KB
+spring.servlet.multipart.max-file-size=200MB
+spring.servlet.multipart.max-request-size=215MB
+
+# MySQL Configuration
+spring.datasource.url=yourdatabaseserveturlwithdatabasename
+spring.datasource.username=yourserverusername
+spring.datasource.password=yourserverpassword
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+# Hibernate Configuration
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQL8Dialect
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
